@@ -1,0 +1,11 @@
+<li class="list-group-item"> <%= user.name%>(<%=user.user_type%>)
+  <%if (user.user_type && user.user_type==="admin" ) {%>
+  <a href="/demoteUser?user=<%=user.name%>">
+    <button class="btn btn-danger">Demote to User</button>
+  </a>
+  <%} else {%>
+  <a href="/promoteUser?user=<%=user.name%>">
+    <button class="btn btn-success">Promote to Admin</button>
+  </a>
+  <%}%>
+</li>

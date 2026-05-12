@@ -1,0 +1,11 @@
+<%- include("templates/header") %>
+
+<form action="/loginSubmit" method="post">
+  <legend>Log In</legend>
+  <input class="form-control" name="email" type="email" placeholder="email">
+  <br />
+  <input class="form-control" name="password" type="password" placeholder="password">
+  <br />
+  <button class="btn btn-success">Submit</button>
+</form>
+<%-include("templates/footer") %>

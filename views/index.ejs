@@ -1,0 +1,15 @@
+<%- include("templates/header") %>
+<div class="container d-flex flex-column align-items-center mt-5 gap-3">
+  <%if (!authentication) {%>
+  <a href="/signup"><button class="btn btn-outline-success">Sign up</button></a>
+  <a href=" /login"><button formAction="/login" class="btn btn-success">Log in</button><a>
+      <% } else { %> <h2>Hello <%=name%></h2>
+      <a href="/members">
+        <button class="btn btn-outline-success">Go to Members Area</button>
+      </a>
+      <a href="/logout">
+        <button class="btn btn-success">Logout</button>
+      </a>
+      <% } %>
+</div>
+<%- include("templates/footer") %>

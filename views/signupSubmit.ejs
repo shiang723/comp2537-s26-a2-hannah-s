@@ -1,0 +1,12 @@
+<%- include("templates/header") %>
+<%if (!name || name == null) { %>
+Name is required. <br />
+<%} if (!email || email == null) { %>
+Email is required. <br />
+<% } if (!password || password == null) { %>
+Password is required. <br />
+<% } if (!validate){ %>
+Name, email, or password given is not valid<br />
+<%}%>
+<a href="/signup">Try again</a>
+<%-include("templates/footer") %>
